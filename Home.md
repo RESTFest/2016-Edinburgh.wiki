@@ -19,4 +19,4 @@ Provisionally, we have a venue at [Codebase](http://www.thisiscodebase.com/) ins
 
 The dates I have been talking about are 14th, 15th and 16th July (massively subject to change, and subject to me visiting the venue in the new year once their refurb has been completed to make sure it's suitable - though I think it will be!).
 
-The entrance will be [here](https://www.google.co.uk/maps/@55.9469525,-3.2023021,3a,75y,59.87h,92.6t/data=!3m6!1e1!3m4!1sR486BmLvwmYzNqkqaR1kxw!2e0!7i13312!8i6656)
+The entrance will be [here](https://www.google.co.uk/maps/@55.9469525,-3.2023021,3a,75y,59.87h,92.6t/data=!3m6!1e1!3m4!1sR486BmLvwmYzNqkqaR1kxw!2e0!7i13312!8i6656) so you can get a feel for where i'm talking about.
