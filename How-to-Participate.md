@@ -14,6 +14,8 @@ This serves as a simple step-by-step guide on how to get involved in this year's
 
 3. Add your name to the [Speakers](https://github.com/RESTFest/2016-Edinburgh/wiki/Speakers) page by editing it on the wiki, and link it to your people page.
 
+4. Sign up on the [mailing list](https://groups.google.com/forum/?fromgroups#!forum/rest-fest) and introduce yourself to the group! :)
+
 ### Tips: 
 
 If you would like feedback on your talk ideas (before or after registering), please don’t hesitate to reach out via at info@restfest.org for further discussion. We’re committed to giving constructive feedback to help you contribute as best you can and feel as comfortable and included as possible. 
