@@ -1,0 +1,152 @@
+<h2 class="pagetitle">Agenda</h2>
+<div id="ddcol_0" class="contentcol page-3 col_main">
+	<div id="dditem_126" class="item html 27">
+		<a id="ddlink_126"></a>
+		<h3 class="ddheader">Thursday - Hack Day</h3><table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30AM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300">Registration, coffee, breakfast.</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-10AM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300">Hackathon Group Formation</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10AM-12:30PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p>Hackathon!</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>&#160;</strong><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong></strong></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:00-5PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p>Hackathon!</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:30PM until</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
+<p>Edinburgh Bar Crawl / Walk up Arthur's seat</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+</tbody>
+</table>
+			</div>
+	<div id="dditem_127" class="item html 26">
+		<a id="ddlink_127"></a>
+		<h3 class="ddheader">Friday - Stack Demo Day & Keynote </h3>
+<p>REST and Hypermedia APIs are made up of many moving parts, and often those get overlooked or undervalued. We wanted to give developers and API designers the chance to pitch and explain their approaches.</p>
+<table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">8:30-9:30AM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" width="300">Check-in &amp; Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; width: 200px; text-align: center;">&#160;<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Featured Talks: Demos of HTTP clients, servers, formats, etc.</b><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">12:30-1:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Extended Talks, Stack Talks, 5in5s</b></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00-7:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Dinner</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">7:00-8:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">
+ <b>KEYNOTE</b>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Mike Kelly</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">9:00-11:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">
+ <p>Boardgames Night!</p>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+</tbody>
+</table>
+			</div>
+	
+
+<div id="dditem_128" class="item html 5">
+		<a id="ddlink_128"></a>
+		<h3 class="ddheader">Saturday - Conference Day</h3><table style="width: 95%;" border="0">
+<tbody>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Morning Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<br /></td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-12:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b>Morning FiveInFive Talks </b><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Various Attendees</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:30-1:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-3:30PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Feature Talks</strong><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Select Attendees<br />
+</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Closing Remarks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00 PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">
+ <b>After Party!</b>
+</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">TBA</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- main ends here -->
