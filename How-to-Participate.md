@@ -8,7 +8,7 @@ This serves as a simple step-by-step guide on how to get involved in this year's
 
    Start by creating a new page on the wiki [here](https://github.com/RESTFest/2016-Edinburgh/wiki/_new), with your name as the title. Then introduce yourself briefly and propose your ideas for talks you're interested in giving. "How To..." talks are encouraged as well as "How Do I?" talks. 
 
-   Each talk proposal should include a title, short abstract (250 words or less), and an indication of the “level” of the talk (beginner, intermediate, advanced). You may also indicate if you would like the talk to be a Lightning Talk  (Five Slides in Five Minutes), or a longer “Featured” talk (30 minutes).
+   Each talk proposal should include a title and short abstract (250 words or less). You may also indicate if you would like the talk to be a Lightning Talk  (Five Slides in Five Minutes), or a longer “Featured” talk (30 minutes).
 
 3. Add your name to the [Speakers](https://github.com/RESTFest/2016-Edinburgh/wiki/Speakers) page by editing it on the wiki, and link it to your people page.
 
