@@ -1,0 +1,19 @@
+# How to get here
+
+*Venue address:*
+
+CodeBase  
+38 Castle Terrace  
+Edinburgh, Scotland EH3 9DZ  
+
+https://goo.gl/maps/x3TmArFExgJ2
+
+## By rail
+
+The nearest major rail station is Edinburgh Waverly. The venue, CodeBase, is a 10-15 minute walk from the station.
+
+## By air
+
+You can fly into Edinburgh Airport and get the Airlink 100 into the city. The venue, CodeBase, is a 10-15 minute walk from Edinburgh Waverly or Shandwick Place (on the Airlink line).
+
+More information for flying available here: http://www.travelmath.com/nearest-airport/Edinburgh,+United+Kingdom
