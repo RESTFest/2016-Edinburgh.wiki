@@ -6,6 +6,7 @@ Here are some other resources on Open Conferences and Unconferences to give you 
 
  * [What is a Five-in-Five Talk?](five-in-five) 
  * [What is a Featured Talk?](featured-talk)
+ * [What is a Stack Day Talk?](Stack-Day-Talk)
  * [Open Panel Discussions](panels)
  * [Open Spaces and Unconferences](open-spaces)
 
