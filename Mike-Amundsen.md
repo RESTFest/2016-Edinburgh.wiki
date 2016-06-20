@@ -22,7 +22,6 @@
 </table>
 
 <h3>Proposed Talks</h3>
-<!--
 <a name="rest-hypermedia-semantics"></a> 
 <table>
   <tr>
@@ -52,7 +51,6 @@ Along the way, we’ll look at working versions of both styles and get a chance 
     <td valign="top">TBA</td>
   </tr>
 </table>
--->
 
 <a name="wadm"></a> 
 <table>
@@ -85,7 +83,6 @@ Throughout the talk, examples of API designs at each WADM level are shown along 
   </tr>
 </table>
 
-<!--
 <a name="representor"></a> 
 <table>
   <tr>
@@ -114,9 +111,7 @@ A key to supporting hypermedia formats on the server side is the ability to map 
     <td valign="top">TBA</td>
   </tr>
 </table>
--->
 
-<!--
 <a name="three-pillars"></a> 
 <table>
   <tr>
@@ -147,7 +142,6 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
 </table>
 -->
 
-<!--
 <a name="conway-laws"></a>
 <table>
   <tr>
@@ -171,7 +165,6 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
     <td valign="top">tba</td>
   </tr>
 </table>
--->
 
 <!--
 <table>
