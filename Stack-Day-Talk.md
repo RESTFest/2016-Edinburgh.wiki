@@ -6,4 +6,4 @@ Similar to [Feature Talks](featured-talk), Stack Day Talks give you more time to
 
 If you want to do a Stack Day talk, add it to your [People Page](speakers) and add your talk to the [Agenda](agenda) on Friday.
 
-Feel free to post questions on the (Mailing List)[xxx], too.
+Feel free to post questions on the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest), too.
