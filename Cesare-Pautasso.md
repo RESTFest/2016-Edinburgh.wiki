@@ -4,7 +4,7 @@
      <img src="http://www.inf.usi.ch/research/sites/default/files/photos/CesarePautasso-avatar.jpg" width="100%"/>
     </td>
     <td valign="top">
-      <p>Cesare Pautasso is associate professor at the USI Faculty of Informatics. He's interested in RESTful business process management, atomic distributed transactions over REST APIs and RESTful conversation patterns</p>
+      <p>Cesare Pautasso is associate professor at the USI Faculty of Informatics. He's interested in RESTful business process management, atomic distributed transactions over REST APIs and RESTful conversation patterns and <a href="https://leanpub.com/email-anti-patterns">email anti-patterns</a></p>
     </td>
     <td valign="top">
       <ul>
