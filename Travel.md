@@ -22,4 +22,4 @@ More information for flying available here: http://www.travelmath.com/nearest-ai
 
 There are a handful of hotels within walking distance of the venue. Here's a map link that points out some of the closest to the CODEBASE location:
 
-http://g.mamund.com/restfest-edinburgh-hotels
+[https://www.google.co.uk/maps/search/Hotel/@55.9457987,-3.2022442,16z/data=!3m1!4b1]
