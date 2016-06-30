@@ -1,4 +1,7 @@
 <h2 class="pagetitle">Agenda</h2>
+
+*NOTE* : All times are estimated, all subject to change. Feel free to edit this agenda as needed and that includes adding your talk in any open slot.
+
 <div id="ddcol_0" class="contentcol page-3 col_main">
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
