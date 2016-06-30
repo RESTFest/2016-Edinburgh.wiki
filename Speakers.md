@@ -1,7 +1,7 @@
 # Speakers
 
-- [[Ben Longden|ben-longden]]
-- [[Tom Christie|tom-christie]]
-- [[Lorna Mitchell|lorna-mitchell]]
-- [[Cesare Pautasso|cesare-pautasso]]
-- [[Mike Amundsen|mamund]]
+1. [[Ben Longden|ben-longden]]
+1. [[Tom Christie|tom-christie]]
+1. [[Lorna Mitchell|lorna-mitchell]]
+1. [[Cesare Pautasso|cesare-pautasso]]
+1. [[Mike Amundsen|mamund]]
