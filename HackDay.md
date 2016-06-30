@@ -9,4 +9,5 @@ This year the HackDay is a wide open event. If you've got ideas on what kinds of
  * Finally start that new OSS project you've always wanted to create
  * [add your ideas year]
 
-
+### HAL-FORMS Spec Cleanup and Sample Implementations.
+I'm looking for a couple people willing to help clean up the HAL-FORMS spec and build some samples. Maybe w/ HAL creator Mike Kelly there, we can make some serious traction? [[mamund]]
