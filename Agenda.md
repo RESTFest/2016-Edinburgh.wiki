@@ -2,7 +2,8 @@
 <div id="ddcol_0" class="contentcol page-3 col_main">
 	<div id="dditem_126" class="item html 27">
 		<a id="ddlink_126"></a>
-		<h3 class="ddheader">Thursday - Hack Day</h3><table style="width: 95%;" border="0">
+		<h3 class="ddheader"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/HackDay">Thursday - Hack Day</a></h3>
+<table style="width: 95%;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30AM</td>
