@@ -50,7 +50,7 @@
 			</div>
 	<div id="dditem_127" class="item html 26">
 		<a id="ddlink_127"></a>
-		<h3 class="ddheader">Friday - Stack Demo Day & Keynote </h3>
+		<h3 class="ddheader"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/StackDay">Friday - Stack Demo Day & Keynote</a> </h3>
 <p>REST and Hypermedia APIs are made up of many moving parts, and often those get overlooked or undervalued. We wanted to give developers and API designers the chance to pitch and explain their approaches.</p>
 <table style="width: 95%;" border="0">
 <tbody>
@@ -92,7 +92,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:00-11:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
- <p>Boardgames Night!</p>
+ <p><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/BoardGames">Boardgames Night!</a></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
