@@ -106,6 +106,7 @@ This 90 minute tutorial walks you through the basics of creating a fully-functio
   <tr>
     <th valign="top">Supplemental</th>
     <td valign="top">
+<a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Hypermedia-Client">Hypermedia Client StackDay Page</a>
     </td>
   </tr>
   <tr>
