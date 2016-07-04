@@ -6,7 +6,7 @@ StackDay is a chance for everyone to show off their favorite tools, libraries, t
 So far, we've to the following StackDay presentations lined up:
 
  * [[Hypermedia Client Tutorial|Hypermedia-Client]] (90 minutes) by [[Mike Amundsen|mamund]]. 
- * [[REST and the RPC resurgence: Will RESTful APIs be forever fused to HTTP|rest-and-rpc]] by tyk.io
+ * [[REST and the RPC resurgence: Will RESTful APIs be forever fused to HTTP|rest-and-rpc]] (60 minutes) by tyk.io
  * [add your StackDay presentation here]
 
 We're working to line up other StackDay presentations now. If you've got an idea for one, just add it to your [[People Page|speakers]] and place the link here.
