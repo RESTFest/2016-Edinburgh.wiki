@@ -112,11 +112,11 @@ A key to supporting hypermedia formats on the server side is the ability to map 
   </tr>
 </table>
 
-<a name="three-pillars"></a> 
+<a name="oaa-challenge"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Three Pillars of Hypermedia Clients</th>
+    <th valign="top" align="left">Dealing with the OAA Challenge for Hypermedia Clients</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -126,7 +126,7 @@ A key to supporting hypermedia formats on the server side is the ability to map 
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-Actually <i>implementing</i> a hypermedia clients means taking care of three fundamental things: 1) late-binding addresses(URLs), 2) late-binding arguments (FORMs), and late-binding workflow (LINKs). Some formats make this easy, some make it hard. Let's see what it takes for a media type to support the <b>Three Pillars of Hypermedia Clients</b>.
+When building hypermedia clients -- clients that have some level of autonomy when operating on responses -- you need to deal with three key challenges. They are OBJECTS, ADDRESSES, and ACTIONS. Whether you are building hypermedia clients for human UIs (ala HTML browsers) or hypermedia clients for middleware components (ala bots and agents) you need to face all three of these elements. Most of us do this in static local code. But there are ways to do this through the messages passed between client and server, too. We'll see how that works.
       </p>
     </td>
   </tr>
@@ -140,7 +140,6 @@ Actually <i>implementing</i> a hypermedia clients means taking care of three fun
     <td valign="top">TBA</td>
   </tr>
 </table>
--->
 
 <a name="conway-laws"></a>
 <table>
