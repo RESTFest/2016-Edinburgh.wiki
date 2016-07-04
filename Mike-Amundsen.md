@@ -52,6 +52,7 @@ Along the way, we’ll look at working versions of both styles and get a chance 
   </tr>
 </table>
 
+<!--
 <a name="wadm"></a> 
 <table>
   <tr>
@@ -82,12 +83,13 @@ Throughout the talk, examples of API designs at each WADM level are shown along 
     <td valign="top"><a href="http://amundsen.com/talks/2016-06-wsrest/index.html">Slides</a></td>
   </tr>
 </table>
+-->
 
-<a name="representor"></a> 
+<a name="hypermedia-clients"></a> 
 <table>
   <tr>
     <th valign="top">Title</th>
-    <th valign="top" align="left">Implementing the Representor Pattern</th>
+    <th valign="top" align="left">Hypermedia Client Tutorial</th>
   </tr>
   <tr>
     <th valign="top">Level</th>
@@ -97,7 +99,7 @@ Throughout the talk, examples of API designs at each WADM level are shown along 
     <th valign="top">Abstract</th>
     <td valign="top">
       <p>
-A key to supporting hypermedia formats on the server side is the ability to map internal object graphs to external message formats. This talk walks through my personal approach to this task. One that I've used often in the last year to give me the ability to add support for a new hypermedia format in a very short amount time w/ minimal risk and interruption to existing server-side code. 
+This 90 minute tutorial walks you through the basics of creating a fully-functional general-use hypermedia client as an HTML Single Page App (SPA). With just a single HTML page, a dash of CSS and a chunk of javascript, you can write a fully-compliant Collection+JSON general-use client that works w/ any API server that outputs Cj responses.
       </p>
     </td>
   </tr>
