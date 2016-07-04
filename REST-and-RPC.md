@@ -1,0 +1,3 @@
+## REST and the RPC resurgence: Will RESTful APIs be forever fused to HTTP
+
+It's been said that things reach their design "peak" just as they become obsolete. REST has become a de-facto style for API design and development, so much so that the tooling, standards and frameworks available to developers to create great APIs now are so advanced that it's hard to imagine they could get any better. But in an ever connected world, how do RESTful principles fit in the increasingly pervasive real-time world?
