@@ -4,6 +4,6 @@
 1. [[Tom Christie|tom-christie]]
 1. [[Lorna Mitchell|lorna-mitchell]]
 1. [[Cesare Pautasso|cesare-pautasso]]
-1. [[Mike Amundsen|mamund]]
+1. [[Mike Amundsen|Mike-Amundsen]]
 1. [[James Baster|james-baster]]
 1. [[Martin Buhr|lonelycode]]
