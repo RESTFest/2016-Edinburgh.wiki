@@ -5,7 +5,8 @@ Blog: [akrabat.com](https://akrabat.com)
 
 ## Proposed talks
 
-### A Rant About Error Handling ([Five-In-Five](Five-In-Five))
+### A Rant About Error Handling 
 
-Most APIs are usable when nothing goes wrong. However, it's when something goes wrong, that an API's true colours show through. In this talk, I will discuss what I consider the minimum viable error response for a competent API through the lens of a real-world example of possibly the worst I have ever seen…
+Most APIs are usable when nothing goes wrong. However, it's when something goes wrong, that an API's true colours show through. In this talk, I will discuss what I consider the minimum viable error response for a competent API through the lens of a real-world example of possibly the worst I have ever seen…  
+([Five-In-Five](Five-In-Five))
 
