@@ -10,3 +10,4 @@
 1. [[Einar W. Høst|Einar-W.-Høst]]
 1. [[Rob Allen|Rob-Allen]]
 1. [[Garry Shutler|Garry-Shutler]]
+1. [[Vlad Știrbu|Vlad-Stirbu]]
