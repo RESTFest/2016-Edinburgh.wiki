@@ -1,7 +1,7 @@
 I work on the program player web api for NRK, the Norwegian public broadcaster.
 
 Twitter: [@einarwh](https://twitter.com/einarwh)  
-Blog: [Ample code](http://einarwh.wordpress.com)
+Blog: [ample code](http://einarwh.wordpress.com)
 
 ## Proposed feature talk
 
