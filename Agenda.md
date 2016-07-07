@@ -41,7 +41,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:30PM until</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">
-<p>Edinburgh Bar Crawl / Walk up Arthur's seat</p>
+<p>Edinburgh Bar Crawl / Walk up <a href="https://en.wikipedia.org/wiki/Arthur%27s_Seat">Arthur's seat</a></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
