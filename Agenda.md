@@ -77,10 +77,23 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-6:00PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Extended Talks, Stack Talks, 5in5s</b></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-3:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><a href=""><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/REST-and-RPC"><b>REST and the RPC resurgence</b></a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Tyk.io<br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">BREAK</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Featured Talks: Demos of HTTP clients, servers, formats, etc.</b><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
 </tr>
+
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00-7:00PM<br /></td>
