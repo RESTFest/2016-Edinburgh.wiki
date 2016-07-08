@@ -10,7 +10,7 @@
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30AM</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300">Registration, coffee, breakfast.</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300">Registration, coffee, [[breakfast]].</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
@@ -56,7 +56,7 @@
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">8:30-9:30AM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" width="300">Check-in &amp; Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;" width="300">Check-in, Coffee &amp; [[breakfast]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; width: 200px; text-align: center;">&#160;<br /></td>
 </tr>
 <tr>
@@ -132,7 +132,7 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Morning Coffee</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Breakfast]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;<br /></td>
 </tr>
 <tr>
