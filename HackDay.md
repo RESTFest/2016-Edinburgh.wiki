@@ -15,3 +15,11 @@ I'm looking for a couple people willing to help clean up the HAL-FORMS spec and 
 ### OpenACalendar
 
 Working on something around my wiki calendar project - more on my page: [[James Baster|james-baster]]
+
+### The power of proxies
+
+Demonstrate how proxies can be used to enhance a very basic API (even just some plain text on a HTTP end point). Each person on team can create something to layer onto the stack to demonstrate the concept of a layered architecture in a fun but somewhat impractical demonstration! [[Ben Longden|ben-longden]]
+
+### Simple servers and (really) clever clients
+
+Using a server as a messaging system to pass messages between clients of different types (manager and player for examples). This was done last year at the US REST Fest event to build REST Chess. We could build on that idea and see where it could go. [[Ben Longden|ben-longden]]
