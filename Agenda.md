@@ -61,7 +61,7 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Hypermedia Client Tutorial Session</b><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Hypermedia-Client"><b>Hypermedia Client Tutorial Session</b></a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Mike Amundsen|mike+amundsen]]<br /></td>
 </tr>
 <!--
