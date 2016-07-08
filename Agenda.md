@@ -67,8 +67,8 @@
 <!--
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Featured Talks: Demos of HTTP clients, servers, formats, etc.</b><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso#proposed-talks"><b>RESTful Conversation Patterns</b></a><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso">Cesare Pautasso</a><br /></td>
 </tr>
 -->
 <tr>
@@ -90,8 +90,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-6:00PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Featured Talks: Demos of HTTP clients, servers, formats, etc.</b><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso#proposed-talks"><b>RESTful Conversation Patterns</b></a><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso">Cesare Pautasso</a><br /></td>
 </tr>
 
 
