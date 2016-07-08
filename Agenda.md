@@ -61,9 +61,16 @@
 </tr>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Hypermedia Client Tutorial Session</b><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Mike Amundsen|mike+amundsen]]<br /></td>
+</tr>
+<!--
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">9:30-12:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><b>Featured Talks: Demos of HTTP clients, servers, formats, etc.</b><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Various Attendees<br /></td>
 </tr>
+-->
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:30-1:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
