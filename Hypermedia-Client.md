@@ -16,7 +16,7 @@ And this client adapts to changes in the API including:
  * Your favorite editor/IDE
  * Basic HTML/CSS skills
  * A strong knowledge of Javascript
- * A good does of skepticism
+ * A good dose of skepticism
 
 
 
