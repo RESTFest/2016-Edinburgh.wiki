@@ -27,7 +27,7 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lunch]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>&#160;</strong><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong></strong></td>
 </tr>
@@ -73,7 +73,7 @@
 -->
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">12:30-1:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">Lunch<strong>&#160;</strong><strong><br /></strong></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">[[Lunch]]<strong>&#160;</strong><strong><br /></strong></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
@@ -143,7 +143,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:30-1:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Lunch<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lunch]]<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
