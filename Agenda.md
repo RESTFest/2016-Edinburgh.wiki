@@ -104,9 +104,9 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">7:00-8:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
- <b>KEYNOTE</b><br />A master class in humble bragging, from the unassuming inventor of the globally-deployed HAL format.
+ <b>KEYNOTE</b><br />"A master class in humble bragging, from the unassuming inventor of the globally-deployed HAL format."
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Mike Kelly<br /> Check out: <a href="https://www.infoq.com/articles/web-apis-hal">An Interview with Mike Kelly</a></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Mike Kelly|Mike-Kelly]]</td>
 </tr>
 
 <tr>
