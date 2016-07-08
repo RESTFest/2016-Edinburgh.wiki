@@ -112,7 +112,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">9:00-11:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
- <p><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/BoardGames">Boardgames Night!</a></p>
+ <p><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Board%20Games">Boardgames Night!</a></p>
 </td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
