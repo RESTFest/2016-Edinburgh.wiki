@@ -98,7 +98,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00-7:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Dinner</td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">(Attendees are on their own for dinner)&#160;</td>
 </tr>
 
 <tr>
