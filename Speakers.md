@@ -1,5 +1,6 @@
 # Speakers
 
+1. [[Mike Kelly|mike-kelly]]
 1. [[Ben Longden|ben-longden]]
 1. [[Tom Christie|tom-christie]]
 1. [[Lorna Mitchell|lorna-mitchell]]
