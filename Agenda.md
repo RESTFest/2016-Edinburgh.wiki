@@ -138,7 +138,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-12:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b>Morning FiveInFive Talks </b><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Various Attendees</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Various Attendees -- ADD YOUR NAME HERE</td>
 </tr>
 
 <tr>
