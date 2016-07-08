@@ -5,5 +5,5 @@ Twitter: [@VladStirbu](https://twitter.com/VladStirbu)
 
 ## Talks ideas
 
-1. REST observers: 
+1. REST observers - chasing the WATCH method
 2. Resources as finite state machines - the journey of building a scoring system for Finnish Taekown-Do Federation.
