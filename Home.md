@@ -20,7 +20,7 @@ Here's some [[text that used to be on this page|initial-idea]]
  * [Code of Conduct](Code-of-Conduct)
  * [About Open Conferences](About)
 
-<a href="https://www.google.com/maps/place/38+Castle+Terrace,+Edinburgh+EH3+9DZ,+UK/@55.9471549,-3.203891,17z/data=!3m1!4b1!4m5!3m4!1s0x4887c798fdeb8389:0x3f2e7340ad918cc5!8m2!3d55.9471549!4d-3.2017023"
+<a href="https://www.google.com/maps/place/38+Castle+Terrace,+Edinburgh+EH3+9DZ,+UK/@55.9471549,-3.203891,17z/data=!3m1!4b1!4m5!3m4!1s0x4887c798fdeb8389:0x3f2e7340ad918cc5!8m2!3d55.9471549!4d-3.2017023">
 <img src="http://mamund.site44.com/images/restfest-uk-map.png" />
 </a>
 
