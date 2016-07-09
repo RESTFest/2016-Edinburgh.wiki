@@ -2,7 +2,7 @@ Edinburgh based developer, works on the tech calendar https://opentechcalendar.c
 
 Will talk about something from that. It heavily uses API's to import data and to export data.
 
-
+ * email james at http://jmbtechnology.co.uk/
  * https://twitter.com/jarofgreen
  * https://twitter.com/opentechcal
 
