@@ -8,6 +8,7 @@ This year the HackDay is a wide open event. If you've got ideas on what kinds of
  * Spend time writing docs and/or demo code for an existing project
  * Finally start that new OSS project you've always wanted to create
  * [add your ideas year]
+ * 
 
 ### HAL-FORMS Spec Cleanup and Sample Implementations.
 I'm looking for a couple people willing to help clean up the HAL-FORMS spec and build some samples. Maybe w/ HAL creator Mike Kelly there, we can make some serious traction? [[mamund]]
@@ -23,3 +24,10 @@ Demonstrate how proxies can be used to enhance a very basic API (even just some 
 ### Simple servers and (really) clever clients
 
 Using a server as a messaging system to pass messages between clients of different types (manager and player for examples). This was done last year at the US REST Fest event to build REST Chess. We could build on that idea and see where it could go. [[Ben Longden|ben-longden]]
+
+### HypermediaHub ###
+
+A website which acts as a hub for hypermedia apis, consisting of
+ - a directory of APIs which API developers can submit
+ - users can star their favourites, and access the APIs through an (extensible) generic HTML client 
+ - it might be interesting to integrate Ben's proxy idea above, so that users could apply proxies of their choice to their apis (e.g. the generic client could be applied using a proxy) [[Harry McIntyre|harry-mcintyre]]
