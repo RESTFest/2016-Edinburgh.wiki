@@ -9,7 +9,7 @@
 <table style="width: 95%;" border="0">
 <tbody>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">8:30-9:30AM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:00-9:30AM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" width="300">Registration, coffee, [[breakfast]].</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
