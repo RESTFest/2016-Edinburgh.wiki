@@ -3,7 +3,16 @@ Shepherding APIs and software crafting at [Nokia Technologies](http://company.no
 Github: [vstirbu](https://github.com/vstirbu)<br>
 Twitter: [@VladStirbu](https://twitter.com/VladStirbu)
 
-## Talks ideas
+## Proposed feature talks
 
-1. REST observers - chasing the WATCH method
-2. Resources as finite state machines - the journey of building a scoring system for Finnish Taekown-Do Federation.
+### Resources as finite state machines
+
+Tutorial on building a simple web service that expose resources implemented using finite state machines.
+
+* How to describe the states and the actions? (DSL)
+* Expose only the actions that are possible in the current state
+* Demo
+
+## Proposed 5-in-5 talks
+
+### REST observers - chasing the WATCH method
