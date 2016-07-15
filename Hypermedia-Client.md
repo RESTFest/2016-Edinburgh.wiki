@@ -1,5 +1,7 @@
 ## Hypermedia Client Tutorial 
 
+**Slides and Code for this session:** https://github.com/apiacademy/2016-07-hyperclient
+
 What does it take to build a general use Hypermedia Client? And why do such a thing anyway? [[Mike Amundsen|Mike-Amundsen]] is here to help you answer these questions and more -- all in 90 minutes or less.
 
 ### Complete Hypermedia in One Session
