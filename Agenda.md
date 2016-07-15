@@ -173,7 +173,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:00-10:15<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">James Baster</td>
 </tr>
 
 <tr>
