@@ -106,7 +106,19 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:15-5:30PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">TBD<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:30-5:45PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">TBD<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:45-6:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">TBD<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
 </tr>
