@@ -89,11 +89,16 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4:30PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso#proposed-talks"><b>RESTful Conversation Patterns</b></a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Cesare-Pautasso">Cesare Pautasso</a><br /></td>
 </tr>
 
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">4:30-6:00PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">TBD<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+</tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00-7:00PM<br /></td>
