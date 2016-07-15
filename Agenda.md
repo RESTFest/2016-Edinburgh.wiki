@@ -113,8 +113,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:30-5:45PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Three things that helped me while I was in France<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Andrew Murray<br /></td>
 </tr>
 
 <tr>
