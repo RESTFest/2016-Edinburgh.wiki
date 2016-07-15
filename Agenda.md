@@ -109,19 +109,19 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-5:15PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Chasing the WATCH method<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Vlad<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Vlad Știrbu|Vlad-Stirbu]]<br /></td>
 </tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:15-5:30PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">A different approach to protecting digital assets from API abuse<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Gabriele Mangini<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Gabriele Mangini|Gabriele-Mangini]]<br /></td>
 </tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:30-5:45PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">Three things that helped me while I was in France<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Andrew Murray<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Andrew Murray|Andrew-Muarry]]<br /></td>
 </tr>
 
 <tr>
