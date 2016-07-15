@@ -179,8 +179,8 @@
 
 <tr> 
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:00-10:15<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Open Tech Calendar: our use and provision of Open Data<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">James Baster</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Open Tech Calendar: discussing issues around importing and supplying of Open Data<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[James Baster|James-Baster]]</td>
 </tr>
 
 <tr>
