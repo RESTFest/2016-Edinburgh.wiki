@@ -153,11 +153,6 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-12:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle" colspan=2><b>Morning FiveInFive Talks </b><br /></td>
-</tr>
-
-<tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-9:45<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b></b><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
