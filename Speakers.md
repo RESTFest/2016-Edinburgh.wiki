@@ -1,5 +1,7 @@
 # Speakers
 
+This page: https://github.com/RESTFest/2016-Edinburgh/wiki/Speakers
+
 1. [[Mike Kelly|mike-kelly]]
 1. [[Ben Longden|ben-longden]]
 1. [[Tom Christie|tom-christie]]
