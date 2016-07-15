@@ -71,10 +71,17 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"></td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-2:30PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">1:30-2:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><a href=""><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/REST-and-RPC"><b>REST and the RPC resurgence</b></a></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Tyk.io<br /></td>
 </tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">HyperMapper<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Harry McIntyre<br /></td>
+</tr>
+
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">2:30-3:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;"><a href=""><b>API's and the pitfalls of REST</b></td>
@@ -101,8 +108,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-5:15PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">HyperMapper<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Harry McIntyre<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">Chasing the WATCH method<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Vlad<br /></td>
 </tr>
 
 <tr>
