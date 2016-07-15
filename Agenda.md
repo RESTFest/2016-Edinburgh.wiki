@@ -79,7 +79,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">HyperMapper<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Harry McIntyre<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Harry McIntyre|Harry-McIntyre]]<br /></td>
 </tr>
 
 <tr>
