@@ -100,6 +100,12 @@
 </tr>
 
 <tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-5:15PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">HyperHub!<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Harry McIntyre<br /></td>
+</tr>
+
+<tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:00-6:00PM<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">TBD<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
