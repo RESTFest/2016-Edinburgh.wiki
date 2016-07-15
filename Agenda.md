@@ -170,12 +170,6 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:00-10:15<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
-</tr>
-
-<tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:15-10:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
