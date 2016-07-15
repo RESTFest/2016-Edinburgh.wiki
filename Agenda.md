@@ -191,8 +191,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:30-10:45<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2 very small tech talks - maths & SEO<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[James Baster|James-Baster]]</td>
 </tr>
 
 <tr>
