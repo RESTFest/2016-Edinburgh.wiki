@@ -238,19 +238,19 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Hypermedia adventure games<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]]</td>
 </tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Resources as finite state machines<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Vlad Știrbu|Vlad-Stirbu]]</td>
 </tr>
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5 Features of a Good API<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Rob Allen|Rob-Allen]]</td>
 </tr>
 
