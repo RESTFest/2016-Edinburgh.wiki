@@ -119,7 +119,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:45-6:00PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">A rand about errors</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;">A rant about errors</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">[[Rob Allen|Rob-Allen]]</td>
 </tr>
 
