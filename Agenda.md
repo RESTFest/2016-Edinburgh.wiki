@@ -154,7 +154,7 @@
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-3:30PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><strong>Feature Talks</strong><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]], [[Lorna MItchell|Lorna-Mitchell]] and [[Vlad Știrbu|Vlad-Stirbu]]<br />
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]], [[Lorna Mitchell|Lorna-Mitchell]], [[Vlad Știrbu|Vlad-Stirbu]] & [[Rob Allen|Rob-Allen]]<br />
 </td>
 </tr>
 <tr>
