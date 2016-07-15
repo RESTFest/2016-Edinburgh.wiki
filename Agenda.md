@@ -107,8 +107,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5:15-5:30PM<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;">Gabriele Mangini<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">Gabriele Mangini<br /></td>
 </tr>
 
 <tr>
