@@ -153,15 +153,9 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-9:45<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b></b><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:45-10:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">9:30-10:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Webhooks<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
 </tr>
 
 <tr>
@@ -189,15 +183,9 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-11:15<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:15-11:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-11:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Hypermedia adventure games<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]]</td>
 </tr>
 
 <tr>
@@ -232,24 +220,36 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-2:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Webhooks<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Hypermedia adventure games<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]]</td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Resources as finite state machines<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Vlad Știrbu|Vlad-Stirbu]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b></b><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:15-2:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:30-2:45<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:45-3:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+</tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5 Features of a Good API<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Rob Allen|Rob-Allen]]</td>
 </tr>
