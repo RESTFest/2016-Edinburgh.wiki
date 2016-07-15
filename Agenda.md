@@ -214,8 +214,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-12:15<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Ngrok<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
 </tr>
 
 <tr>
