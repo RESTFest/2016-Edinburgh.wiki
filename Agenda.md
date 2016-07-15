@@ -236,6 +236,13 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]], [[Lorna Mitchell|Lorna-Mitchell]], [[Vlad Știrbu|Vlad-Stirbu]] & [[Rob Allen|Rob-Allen]]<br />
 </td>
 </tr>
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-2:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
+</tr>
+
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Closing Remarks<br /></td>
