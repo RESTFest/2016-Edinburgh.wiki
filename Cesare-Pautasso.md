@@ -45,3 +45,33 @@
     <td valign="top"></td>
   </tr> -->
 </table>
+
+
+
+
+
+<table>
+  <tr>
+    <th valign="top">Title</th>
+    <th valign="top" align="left"><a name="tcc">A RESTful Conversation for Distributed Atomic Transactions</a></th>
+  </tr>
+  <tr>
+    <th valign="top">Level</th>
+    <td valign="top">15 Minutes</td>
+  </tr>
+  <tr>
+    <th valign="top">Abstract</th>
+    <td valign="top">
+The REST architectural style supports the reliable interaction of clients with a single server. However, no guarantees can be made for more complex interactions which require to atomically transfer state among resources distributed across multiple servers. In this paper we describe a lightweight design for transactional composition of RESTful services. The approach -- based on the Try-Cancel/Confirm (TCC) pattern -- does not require any extension to the HTTP protocol. The design assumes that resources are designed to comply with the TCC pattern and ensures that the resources involved in the transaction are not aware of it. It delegates the responsability of achieving the atomicity of the transaction to a coordinator which exposes a RESTful API.</td>
+  </tr>
+  <tr>
+    <th valign="top">Supplemental</th>
+    <td valign="top"><ul><li></li></ul>
+</td>
+  </tr>
+<!--  <tr>
+    <th valign="top">Slides</th>
+    <td valign="top"></td>
+  </tr> -->
+</table>
+
