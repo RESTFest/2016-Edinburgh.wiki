@@ -16,3 +16,4 @@ This page: https://github.com/RESTFest/2016-Edinburgh/wiki/Speakers
 1. [[Vlad Știrbu|Vlad-Stirbu]]
 1. [[James Hirst|James Hirst]]
 1. [[Harry McIntyre| Harry-McIntyre]]
+1. [[Kristof Van Tomme|Kristof-Van-Tomme]]
