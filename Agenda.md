@@ -210,8 +210,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:30-11:45<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Code sample libraries<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Kristof Van Tomme|Kristof-Van-Tomme]]</td>
 </tr>
 
 <tr>
