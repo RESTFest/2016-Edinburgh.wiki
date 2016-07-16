@@ -198,7 +198,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:45-11:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws>Conway's Four Laws</a><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws">Conway's Four Laws</a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Mike Amundsen|Mike-Amundsen]]</td>
 </tr>
 
