@@ -66,7 +66,7 @@ The REST architectural style supports the reliable interaction of clients with a
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"><ul><li></li></ul>
+    <td valign="top"><ul><li>Guy Pardon, and Cesare Pautasso, <a href="http://design.inf.usi.ch/publications/2014/wsrest/tcc">Atomic Distributed Transactions: a RESTful Design</a>, 5th International Workshop on Web APIs and RESTful Design, Seoul, Korea, ACM, April, 2014.</li></ul>
 </td>
   </tr>
 <!--  <tr>
