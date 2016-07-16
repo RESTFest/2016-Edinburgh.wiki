@@ -158,7 +158,7 @@
 
 <div id="dditem_128" class="item html 5">
 		<a id="ddlink_128"></a>
-		<h3 class="ddheader">Saturday - Conference Day</h3><table style="width: 95%;" border="0">
+		<h3 class="ddheader">Saturday - TalkDay</h3><table style="width: 95%;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
