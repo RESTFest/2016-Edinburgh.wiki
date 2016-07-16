@@ -204,80 +204,75 @@
 </tr>
 -->
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-11:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-12:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Hypermedia adventure games<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Einar W. Høst|Einar-W.-Høst]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:30-11:45<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-12:15<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2 very small tech talks - maths & SEO<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[James Baster|James-Baster]]</td>
+</tr>
+
+
+<tr>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:15-12:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Code sample libraries<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Kristof Van Tomme|Kristof-Van-Tomme]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:45-12:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2 very small tech talks - maths & SEO<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[James Baster|James-Baster]]</td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:00-12:15<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:45-13:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Ngrok<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:15-12:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:00-13:15<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws">Conway's Four Laws</a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Mike Amundsen|Mike-Amundsen]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:30-1:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:15-14:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lunch]]<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-2:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">14:00-14:15<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Finite state machines everywhere<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Vlad Știrbu|Vlad-Stirbu]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:00-2:15<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><b></b><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
-</tr>
-
-<tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:15-2:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">14:15-14:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Anatomy of a great Developer Portal
 <br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Kristof Van Tomme|Kristof-Van-Tomme]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:30-2:45<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">14:30-14:45<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">A RESTful Conversation for Distributed Atomic Transactions</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Cesare Pautasso]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:45-3:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">14:45-15:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">How to hypermedia?<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Tamás Demeter-Haludka|Tamas-Demeter-Haludka]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:00-3:30<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">15:00-15:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">5 Features of a Good API<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Rob Allen|Rob-Allen]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">3:30-4PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">15:30-16:00PM</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Closing Remarks<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
