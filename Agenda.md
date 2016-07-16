@@ -252,8 +252,9 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:15-2:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Anatomy of a great Developer Portal
+<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Kristof Van Tomme|Kristof-Van-Tomme]]</td>
 </tr>
 
 <tr>
