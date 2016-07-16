@@ -190,6 +190,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Garry Shutler|Garry Shutler]]</td>
 </tr>
 
+<!--
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:30-10:45<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2 very small tech talks - maths & SEO<br /></td>
@@ -201,7 +202,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws">Conway's Four Laws</a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Mike Amundsen|Mike-Amundsen]]</td>
 </tr>
-
+-->
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:00-11:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Hypermedia adventure games<br /></td>
@@ -216,8 +217,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">11:45-12:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2 very small tech talks - maths & SEO<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[James Baster|James-Baster]]</td>
 </tr>
 
 <tr>
@@ -228,8 +229,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:15-12:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws">Conway's Four Laws</a><br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Mike Amundsen|Mike-Amundsen]]</td>
 </tr>
 
 <tr>
