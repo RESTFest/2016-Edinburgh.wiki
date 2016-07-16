@@ -22,6 +22,7 @@
 </table>
 
 <h3>Proposed Talks</h3>
+<!--
 <a name="rest-hypermedia-semantics"></a> 
 <table>
   <tr>
@@ -51,6 +52,7 @@ Along the way, we’ll look at working versions of both styles and get a chance 
     <td valign="top">TBA</td>
   </tr>
 </table>
+-->
 
 <!--
 <a name="wadm"></a> 
@@ -115,6 +117,7 @@ This 90 minute tutorial walks you through the basics of creating a fully-functio
   </tr>
 </table>
 
+<!--
 <a name="oaa-challenge"></a> 
 <table>
   <tr>
@@ -143,6 +146,7 @@ When building hypermedia clients -- clients that have some level of autonomy whe
     <td valign="top">TBA</td>
   </tr>
 </table>
+-->
 
 <a name="conway-laws"></a>
 <table>
@@ -160,7 +164,12 @@ When building hypermedia clients -- clients that have some level of autonomy whe
   </tr>
   <tr>
     <th valign="top">Supplemental</th>
-    <td valign="top"></td>
+    <td valign="top">
+<ul>
+<li>https://en.wikipedia.org/wiki/Conway%27s_law</li>
+<li>https://www.thoughtworks.com/insights/blog/demystifying-conways-law</li>
+</ul>
+</td>
   </tr>
   <tr>
     <th valign="top">Slides</th>
