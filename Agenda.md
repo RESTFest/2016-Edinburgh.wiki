@@ -283,11 +283,11 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">18:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">17:30<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
  <b>After Party!</b>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">TBA</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">AKVA - [[http://www.bodabar.com/akva/]]</td>
 </tr>
 </tbody>
 </table>
