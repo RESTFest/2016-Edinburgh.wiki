@@ -186,7 +186,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">10:15-10:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Designing an API for developer happiness</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Designing an API for developer happiness|Garry Shutler#designing-an-api-for-developer-happiness]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Garry Shutler|Garry Shutler]]</td>
 </tr>
 
