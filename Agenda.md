@@ -240,7 +240,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">1:30-2:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Resources as finite state machines<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Finite state machines everywhere<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Vlad Știrbu|Vlad-Stirbu]]</td>
 </tr>
 
