@@ -264,8 +264,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:45-3:00<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">How to hypermedia?<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Tamás Demeter-Haludka|Tamas-Demeter-Haludka]]</td>
 </tr>
 
 <tr>
