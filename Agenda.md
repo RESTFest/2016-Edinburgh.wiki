@@ -255,7 +255,7 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">14:15-14:30<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[A RESTful Conversation for Distributed Atomic Transactions](Cesare Pautasso#tcc)</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[A RESTful Conversation for Distributed Atomic Transactions|Cesare Pautasso#tcc]]</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Cesare Pautasso]]</td>
 </tr>
 
