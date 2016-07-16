@@ -272,12 +272,12 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">15:30-16:00PM</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">15:30-16:00</td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Closing Remarks<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">6:00 PM<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">18:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
  <b>After Party!</b>
 </td>
