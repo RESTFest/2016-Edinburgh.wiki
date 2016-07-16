@@ -166,8 +166,9 @@ When building hypermedia clients -- clients that have some level of autonomy whe
     <th valign="top">Supplemental</th>
     <td valign="top">
 <ul>
-<li>https://en.wikipedia.org/wiki/Conway%27s_law</li>
-<li>https://www.thoughtworks.com/insights/blog/demystifying-conways-law</li>
+<li><a href="https://en.wikipedia.org/wiki/Conway%27s_law">Conway's Law</a> (Wikipedia)</li>
+<li><a href="https://www.thoughtworks.com/insights/blog/demystifying-conways-law>Demistifying Conway's Law</a> (Sam Newman)</li>
+<li><a href="http://www.melconway.com/Home/Conways_Law.html">How Do Committees Invent?</a> (Mel Conway)</li>
 </ul>
 </td>
   </tr>
