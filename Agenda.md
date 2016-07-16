@@ -155,10 +155,10 @@
 </table>
 			</div>
 	
-
+**We plan to record and live-stream all talks today. If you prefer we NOT record/live-stream your talk, let us know.**
 <div id="dditem_128" class="item html 5">
 		<a id="ddlink_128"></a>
-		<h3 class="ddheader">Saturday - TalkDay</h3><table style="width: 95%;" border="0">
+		<h3 class="ddheader">Saturday - Talk Day</h3><table style="width: 95%;" border="0">
 <tbody>
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
