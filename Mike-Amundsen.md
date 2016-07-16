@@ -174,7 +174,7 @@ When building hypermedia clients -- clients that have some level of autonomy whe
   </tr>
   <tr>
     <th valign="top">Slides</th>
-    <td valign="top">tba</td>
+    <td valign="top"><a href="http://amundsen.com/talks/2016-07-restfest-conway/index.html">PDF Slides</a></td>
   </tr>
 </table>
 
