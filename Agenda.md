@@ -223,19 +223,19 @@
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:45-13:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:30-12:45<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">Ngrok<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lorna Mitchell|Lorna-Mitchell]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:00-13:15<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">12:45-13:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><a href="https://github.com/RESTFest/2016-Edinburgh/wiki/Mike-Amundsen#conway-laws">Conway's Four Laws</a><br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Mike Amundsen|Mike-Amundsen]]</td>
 </tr>
 
 <tr>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:15-14:00<br /></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">13:00-14:00<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Lunch]]<br /></td>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">&#160;</td>
 </tr>
