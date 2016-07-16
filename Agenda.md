@@ -287,7 +287,7 @@
 <td style="border: 1px solid #aaaaaa; padding: 5px;">
  <b>After Party!</b>
 </td>
-<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">AKVA - [[http://www.bodabar.com/akva/]] [[https://www.google.co.uk/maps/dir/CodeBase,+Castle+Terrace,+Edinburgh/Akva,+129+Fountainbridge,+Edinburgh+EH3+9QG/@55.9456631,-3.2043829,16z/data=!4m14!4m13!1m5!1m1!1s0x4887c7991a24de13:0x5727e05b4321b9f6!2m2!1d-3.2017023!2d55.9471549!1m5!1m1!1s0x4887c7a199fc0dd9:0xcee3a3246fc4a99c!2m2!1d-3.2083657!2d55.9432314!5i2]]</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px; text-align: center;">AKVA - [[http://www.bodabar.com/akva/]] [[Directions|https://www.google.co.uk/maps/dir/CodeBase,+Castle+Terrace,+Edinburgh/Akva,+129+Fountainbridge,+Edinburgh+EH3+9QG/@55.9456631,-3.2043829,16z/data=!4m14!4m13!1m5!1m1!1s0x4887c7991a24de13:0x5727e05b4321b9f6!2m2!1d-3.2017023!2d55.9471549!1m5!1m1!1s0x4887c7a199fc0dd9:0xcee3a3246fc4a99c!2m2!1d-3.2083657!2d55.9432314!5i2]]</td>
 </tr>
 </tbody>
 </table>
