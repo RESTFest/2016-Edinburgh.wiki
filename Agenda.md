@@ -155,7 +155,8 @@
 </table>
 			</div>
 	
-**We plan to record and live-stream all talks today. If you prefer we NOT record/live-stream your talk, let us know.**
+<b>We plan to record and live-stream all talks today. If you prefer we NOT record/live-stream your talk, let us know.</b>
+
 <div id="dditem_128" class="item html 5">
 		<a id="ddlink_128"></a>
 		<h3 class="ddheader">Saturday - Talk Day</h3><table style="width: 95%;" border="0">
