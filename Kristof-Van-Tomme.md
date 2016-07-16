@@ -4,4 +4,4 @@ I'm CEO/co-founder of [[Pronovix|http://pronovix.com/]] , a [[Drupal|https://www
 
 I love public speaking, especially if I can talk about business and community strategy at Drupal and Open Source related events. Since 2010 I've been building bridges between the ([[DITA|https://en.wikipedia.org/wiki/Darwin_Information_Typing_Architecture]]) Documentation and Drupal community, as part of these activities I've started a [[Write The Docs meetup in London|http://www.meetup.com/Write-The-Docs-London/]]. A few months ago I started a 2nd meetup in London, this time [[dedicated to API Strategy and Tactic talks|http://www.meetup.com/API-Strategy-Tactics-London/]].
 
-I would like to present "Anatomy of a great developer portal", an introduction talk followed by a discussion about what makes a great Developer Experience, and how we can build Developer Portals that get more developers to use our APIs. 
+I would like to present "Anatomy of a great developer portal", an introduction talk followed by a discussion about what makes a great Developer Experience. Explore with the audience how we can build better Developer Portals that get more developers to use our APIs. 
