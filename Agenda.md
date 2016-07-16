@@ -258,8 +258,8 @@
 
 <tr>
 <td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">2:30-2:45<br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"><br /></td>
-<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle"></td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">A RESTful Conversation for Distributed Atomic Transactions</td>
+<td style="border: 1px solid #aaaaaa; padding: 5px;" valign="middle">[[Cesare Pautasso]]</td>
 </tr>
 
 <tr>
