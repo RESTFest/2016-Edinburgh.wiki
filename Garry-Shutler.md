@@ -19,3 +19,5 @@ How do you go about designing an API that makes developers happy?
     * Request journalling, background processing, ID mapping
  * [Choosing a better time to fail](https://www.cronofy.com/blog/choosing-a-better-time-to-fail/)
     * Embracing unhappy paths
+ * [Opaque IDs](https://www.cronofy.com/blog/opaque-ids/)
+    * What opaque IDs are and why we use them
