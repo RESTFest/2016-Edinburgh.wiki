@@ -1,6 +1,6 @@
 https://ngrok.com/
 
-http://requestb.in
+http://requestbin.com
 
 https://www.charlesproxy.com/
 
